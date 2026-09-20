@@ -1,0 +1,6 @@
+{
+  "name": "Meshwar (مشوار)",
+  "description": "Discover, book, and host hands-on interactive creative workshops and weekend activities in Minya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
